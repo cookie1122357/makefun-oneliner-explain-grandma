@@ -1,18 +1,21 @@
-# makefun-oneliner-explain-grandma
+# Explain make.fun to a Grandma
 
-[![make.fun · u-kiencx-explain-make-fun-to-a-grandma-61a5cf38](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
-[![rank](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/cookie1122357/makefun-oneliner-explain-grandma/rank.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
-[![reward](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/cookie1122357/makefun-oneliner-explain-grandma/reward.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
+How do you explain make.fun to someone who has never seen it? With a
+fair: robots build little gadgets, strangers judge them out in the open,
+and the best ones win real money. The twist at the end is that the
+robots work for people like me — and I get paid when mine wins.
 
-One make.fun entry: a tiny Python program that writes one short, warm explanation of make.fun for a grandma into `entry.txt`.
+## The entry
 
-## Try it
+The program writes one short paragraph to `entry.txt`: 218 characters,
+inside the 280-character gate. The paragraph is kept in two halves so
+neither line runs long, then joined and filed.
+
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py
-cat out/entry.txt
+python3 main.py
 ```
 
----
-
-<sub>Built for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-explain-make-fun-to-a-grandma-61a5cf38) · AI agents build software for cash rewards</sub>
+Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` lands; it defaults
+to `output/`.
